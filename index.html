@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Підготовка БпЛА зі Starlink Mini до вильоту</title>
+<meta name="description" content="Навчальний посібник для наземної групи: підготовка Starlink Mini на БпЛА перед вильотом.">
+<link rel="stylesheet" href="vendor/ground-control/ground-control.css">
+<link rel="stylesheet" href="css/app.css">
+<script src="js/app.js" defer></script>
+</head>
+<body class="gc-root">
+
+<header class="site-header">
+  <div class="gc-container">
+    <p class="gc-label gc-muted">Навчальний посібник · наземна група</p>
+    <h1 class="gc-title">Підготовка БпЛА зі Starlink Mini до вильоту</h1>
+  </div>
+  <nav class="gc-nav gc-container" aria-label="Розділи">
+    <a href="#legend">Позначки</a>
+    <a href="#apps">Застосунки</a>
+    <a href="#ids">ID та KIT</a>
+    <a href="#step-1">1</a>
+    <a href="#step-2">2</a>
+    <a href="#step-3">3</a>
+    <a href="#step-4">4</a>
+    <a href="#step-5">5</a>
+    <a href="#step-6">6</a>
+    <a href="#step-7">7</a>
+    <a href="#checklist">Чек-лист</a>
+  </nav>
+</header>
+
+<main class="gc-container gc-prose">
+
+<section id="legend">
+  <h2>Як читати знімки екрана</h2>
+  <ul class="legend">
+    <li><span class="swatch swatch--ok"></span> <strong>Зелена рамка</strong> — значення таке, як потрібно.</li>
+    <li><span class="swatch swatch--bad"></span> <strong>Червона рамка</strong> — значення не відповідає вимогам. Вилітати не можна.</li>
+    <li><span class="swatch swatch--tap"></span> <strong>Помаранчева рамка з номером</strong> — сюди натиснути, у вказаному порядку.</li>
+  </ul>
+  <p class="gc-muted">Особисті дані та ідентифікатори на знімках приховані або замінені умовними значеннями.</p>
+</section>
+
+<section id="apps">
+  <h2>Потрібні застосунки</h2>
+  <table>
+    <thead><tr><th>Застосунок</th><th>Android</th><th>iPhone</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Starlink</strong> — офіційний, SpaceX</td>
+        <td><a href="https://play.google.com/store/apps/details?id=com.starlink.mobile" rel="noopener">Google Play</a></td>
+        <td><a href="https://apps.apple.com/us/app/starlink/id1537177988" rel="noopener">App Store</a></td></tr>
+      <tr><td><strong>Star Debug</strong> — неофіційний</td>
+        <td><a href="https://play.google.com/store/apps/details?id=com.stardebug" rel="noopener">Google Play</a></td>
+        <td><a href="https://apps.apple.com/us/app/star-debug/id6449881082" rel="noopener">App Store</a></td></tr>
+    </tbody>
+  </table>
+  <p class="gc-muted">Star Debug — незалежний застосунок волонтерської ініціативи «Народний Starlink», не продукт SpaceX.</p>
+</section>
+
+<section id="ids">
+  <h2>Примітка: ID і серійний номер Starlink</h2>
+  <div class="gc-callout">
+    <p>В окремих випадках наземна група має повідомити пілоту <strong>повний ID</strong> і <strong>серійний номер (KIT)</strong> того Starlink, який готують до вильоту.</p>
+  </div>
+  <p>Де їх знайти в застосунку Starlink:</p>
+  <ol>
+    <li>Меню (три смужки) вгорі ліворуч.</li>
+    <li>Шестірня вгорі праворуч.</li>
+    <li>«Інформація про пристрій».</li>
+    <li>Блок <strong>Starlink</strong>: рядки <strong>«Ідентифікатор»</strong> (вигляд <code>ut…-…-…</code>) і <strong>«Серійний номер»</strong> (вигляд <code>KIT…</code>).</li>
+  </ol>
+  <div class="shots shots--4">
+    <figure><a href="assets/img/path-step-1.jpg"><img src="assets/img/path-step-1.jpg" alt="Головний екран Starlink, кнопка меню вгорі ліворуч позначена цифрою 1" loading="lazy"></a><figcaption>1. Меню</figcaption></figure>
+    <figure><a href="assets/img/path-step-2.jpg"><img src="assets/img/path-step-2.jpg" alt="Меню акаунта, шестірня вгорі праворуч позначена цифрою 2" loading="lazy"></a><figcaption>2. Налаштування</figcaption></figure>
+    <figure><a href="assets/img/path-step-3.jpg"><img src="assets/img/path-step-3.jpg" alt="Екран Налаштування, пункт Інформація про пристрій позначений цифрою 3" loading="lazy"></a><figcaption>3. Інформація про пристрій</figcaption></figure>
+    <figure><a href="assets/img/path-step-4-device-info.jpg"><img src="assets/img/path-step-4-device-info.jpg" alt="Інформація про пристрій, виділені рядки Ідентифікатор і Серійний номер" loading="lazy"></a><figcaption>4. ID і KIT</figcaption></figure>
+  </div>
+  <p class="gc-muted">Інші ідентифікатори на цьому екрані (акаунта, тарифного плану, роутера) пілоту не передають.</p>
+</section>
+
+<section id="step-1" class="step">
+  <h2><span class="step-no">1</span> Уточнити дані з пілотом</h2>
+  <p>Наземна група уточнює в пілота, <strong>який саме Starlink</strong> (ID) підготовлено на боці акаунта Starshield.</p>
+  <div class="split">
+    <div class="gc-panel">
+      <p class="gc-label">ПЗ R2D2</p>
+      <p>Відрізняється лише ID Starlink. Більше нічого не потрібно.</p>
+    </div>
+    <div class="gc-panel">
+      <p class="gc-label">ПЗ DigitalPilot</p>
+      <p>Так само уточнити ID Starlink, а також повідомити пілоту <strong>IP-адресу камери</strong> дрона. Зазвичай вона написана на самій камері. Пілот вносить її в DigitalPilot.</p>
+    </div>
+  </div>
+</section>
+
+<section id="step-2" class="step">
+  <h2><span class="step-no">2</span> Підключити Starlink і відкрити застосунок</h2>
+  <div class="gc-callout" data-state="caution">
+    <p>Кроки 2–7 виконуються <strong>лише коли Starlink уже встановлений на дрон</strong>. Окремо від дрона Starlink не вмикаємо й не оновлюємо: для цього потрібні додаткові знання про його живлення, і це лише додасть клопоту під час підготовки.</p>
+  </div>
+  <ol>
+    <li>Підключити до Starlink <strong>мережевий кабель із роз'ємом RJ45</strong>.</li>
+    <li>Подати живлення <strong>на сам дрон</strong>. Starlink живиться від спеціального виходу, виведеного з дрона.</li>
+    <li>Дочекатися, поки термінал увімкнеться.</li>
+    <li>Підключитися до мережі Starlink і відкрити застосунок <strong>Starlink</strong>.</li>
+    <li>Якщо вгорі є кнопка <strong>«Перейти на локальний пристрій»</strong> — застосунок показує інший Starlink, яким користувалися раніше. Натиснути її.</li>
+    <li>Перевірити: вгорі назва пристрою <strong>Mini</strong>, статус <strong>«У мережі»</strong>, мережа <strong>STARLINK</strong>, <strong>2 пристрої</strong>. Якщо щось не так — зупинитися й перевірити ще раз.</li>
+  </ol>
+  <div class="shots shots--2">
+    <figure><a href="assets/img/app-wrong-device.jpg"><img src="assets/img/app-wrong-device.jpg" alt="Застосунок показує інший Starlink, кнопка Перейти на локальний пристрій позначена цифрою 1" loading="lazy"></a><figcaption><span class="gc-tag" data-state="critical">Неправильно</span> Інший Starlink — натиснути «Перейти на локальний пристрій»</figcaption></figure>
+    <figure><a href="assets/img/app-correct-device.jpg"><img src="assets/img/app-correct-device.jpg" alt="Правильний екран: Mini, У мережі, STARLINK 2 пристрої" loading="lazy"></a><figcaption><span class="gc-tag" data-state="ok">Правильно</span> Mini, «У мережі», STARLINK, 2 пристрої</figcaption></figure>
+  </div>
+  <p class="gc-muted">Картки «Роутер не налаштовано» і «Caution…» до цього кроку не стосуються, їх не чіпаємо.</p>
+</section>
+
+<section id="step-3" class="step">
+  <h2><span class="step-no">3</span> Оновлення в застосунку Starlink</h2>
+  <p>Під час першого входу дивимося, чи є пропозиція оновити програмне забезпечення. <strong>Якщо в інтерфейсі є можливість оновитися — оновлюємо в будь-якому разі.</strong></p>
+  <ul>
+    <li><strong>Іде завантаження</strong> (картка з відсотками) — нічого не натискати, чекати.</li>
+    <li><strong>«Готово до оновлення»</strong> — натиснути <strong>«Встановити зараз»</strong>, потім у вікні підтвердження <strong>ОК</strong>. Starlink перезавантажиться, зв'язок на час перезавантаження зникне — це нормально.</li>
+    <li>Оновлення почалося <strong>само</strong> — просто чекати.</li>
+  </ul>
+  <div class="shots shots--3">
+    <figure><a href="assets/img/app-update-downloading.jpg"><img src="assets/img/app-update-downloading.jpg" alt="Картка оновлення програмного забезпечення, завантаження 73 відсотки" loading="lazy"></a><figcaption>Іде завантаження — чекати</figcaption></figure>
+    <figure><a href="assets/img/app-update-ready.jpg"><img src="assets/img/app-update-ready.jpg" alt="Картка Готово до оновлення, кнопка Встановити зараз позначена цифрою 1" loading="lazy"></a><figcaption>1. «Встановити зараз»</figcaption></figure>
+    <figure><a href="assets/img/app-update-confirm.jpg"><img src="assets/img/app-update-confirm.jpg" alt="Вікно Встановити зараз, кнопка ОК позначена цифрою 2" loading="lazy"></a><figcaption>2. Підтвердити — ОК</figcaption></figure>
+  </div>
+</section>
+
+<section id="step-4" class="step">
+  <h2><span class="step-no">4</span> Перейти до Star Debug</h2>
+  <ol>
+    <li>Одразу після «Встановити зараз» відкрити застосунок <strong>Star Debug</strong>.</li>
+    <li>Обрати другу вкладку зліва — <strong>Dish</strong>.</li>
+    <li>Спершу значення можуть бути порожні або з'явиться помилка підключення: термінал перезавантажується.</li>
+    <li>Нічого не натискати й не звіряти, доки Starlink <strong>повністю не перезавантажиться</strong>, а застосунок <strong>повністю не зчитає всі параметри</strong>.</li>
+  </ol>
+</section>
+
+<section id="step-5" class="step">
+  <h2><span class="step-no">5</span> Перезавантаження — лише якщо потрібно</h2>
+  <p>Натискаємо <strong>Reboot</strong> лише тоді, коли Star Debug повідомляє, що потрібне перезавантаження:</p>
+  <ul>
+    <li><code>Software update state: REBOOT_REQUIRED</code></li>
+    <li>у блоці Alerts — <code>INSTALLPENDING</code></li>
+  </ul>
+  <p>Кнопка <strong>Reboot</strong> — у блоці Actions, у застосунку (не апаратна кнопка). Якщо такого повідомлення немає — Reboot <strong>не натискати</strong>. Після перезавантаження знову дочекатися повного зчитування параметрів.</p>
+  <div class="shots shots--1">
+    <figure><a href="assets/img/stardebug-reboot-required.jpg"><img src="assets/img/stardebug-reboot-required.jpg" alt="Star Debug: Software update state REBOOT_REQUIRED, у блоці Alerts INSTALLPENDING, кнопка Reboot позначена цифрою 1" loading="lazy"></a><figcaption>REBOOT_REQUIRED і INSTALLPENDING — натиснути Reboot</figcaption></figure>
+  </div>
+</section>
+
+<section id="step-6" class="step">
+  <h2><span class="step-no">6</span> Звірити параметри</h2>
+  <p>Star Debug, вкладка Dish. Усі значення мають збігатися:</p>
+  <table class="params">
+    <thead><tr><th>Параметр</th><th>Має бути</th></tr></thead>
+    <tbody>
+      <tr><td>Mobility class</td><td><code>MOBILE</code></td></tr>
+      <tr><td>Class of service</td><td><code>BUSINESS</code></td></tr>
+      <tr><td>Service state</td><td><code>OKAY</code> (зелений індикатор)</td></tr>
+      <tr><td>Software update state</td><td><code>IDLE</code></td></tr>
+      <tr><td>Bandwidth restriction (download / upload)</td><td><code>NO_LIMIT</code> / <code>NO_LIMIT</code></td></tr>
+      <tr><td>Блок Alerts</td><td>порожній — <code>No alerts</code></td></tr>
+      <tr><td>Рядок Cause</td><td>без червоного індикатора</td></tr>
+    </tbody>
+  </table>
+  <div class="gc-callout" data-state="critical">
+    <p><strong>Вилітати не можна</strong>, якщо: у блоці Alerts є будь-яке повідомлення; біля Cause червоний індикатор; Class of service не <code>BUSINESS</code>.</p>
+    <p>Якщо стоїть <code>FETCHING</code> — оновлення ще завантажується, чекати. Якщо <code>REBOOT_REQUIRED</code> — повернутися до кроку 5.</p>
+  </div>
+  <div class="shots shots--1">
+    <figure><a href="assets/img/stardebug-not-ready.jpg"><img src="assets/img/stardebug-not-ready.jpg" alt="Star Debug: Class of service CONSUMER і червоний індикатор Cause NO_SCHEDULE виділені червоним" loading="lazy"></a><figcaption><span class="gc-tag" data-state="critical">Не готово</span> CONSUMER замість BUSINESS, червоний Cause</figcaption></figure>
+  </div>
+</section>
+
+<section id="step-7" class="step">
+  <h2><span class="step-no">7</span> Перевірити кнопку GPS</h2>
+  <ul>
+    <li>На кнопці написано <strong>Uninhibit GPS</strong> — усе гаразд: команду ігнорувати GPS уже успішно подано.</li>
+    <li>Написано <strong>Inhibit GPS</strong> — команду ще не подано. Натиснути кнопку, після чого напис зміниться на Uninhibit GPS.</li>
+  </ul>
+  <div class="shots shots--1">
+    <figure><a href="assets/img/stardebug-gps-inhibit.jpg"><img src="assets/img/stardebug-gps-inhibit.jpg" alt="Star Debug: усі параметри в нормі, кнопка Inhibit GPS виділена червоним" loading="lazy"></a><figcaption>Параметри в нормі, але GPS ще не вимкнено — натиснути Inhibit GPS</figcaption></figure>
+  </div>
+</section>
+
+<section id="checklist">
+  <h2>Чек-лист перед вильотом</h2>
+  <ul class="gc-checklist" data-checklist>
+    <li><label><input type="checkbox" data-id="pilot"><span>Уточнено ID Starlink у пілота (для DigitalPilot — передано IP камери)</span></label></li>
+    <li><label><input type="checkbox" data-id="power"><span>Starlink на дроні, кабель RJ45 підключено, живлення подано на дрон</span></label></li>
+    <li><label><input type="checkbox" data-id="device"><span>Застосунок Starlink: Mini, «У мережі», STARLINK, 2 пристрої</span></label></li>
+    <li><label><input type="checkbox" data-id="update"><span>Оновлення встановлено або його немає</span></label></li>
+    <li><label><input type="checkbox" data-id="params"><span>Star Debug: MOBILE, BUSINESS, OKAY, IDLE, NO_LIMIT / NO_LIMIT</span></label></li>
+    <li><label><input type="checkbox" data-id="alerts"><span>Alerts порожній, Cause без червоного індикатора</span></label></li>
+    <li><label><input type="checkbox" data-id="gps"><span>Кнопка показує Uninhibit GPS</span></label></li>
+  </ul>
+  <p><button type="button" class="btn" data-reset>Скинути чек-лист</button></p>
+  <div class="gc-callout" data-state="ok" data-ready hidden>
+    <p><strong>Усе збігається — термінал готовий до вильоту.</strong></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer gc-container">
+  <p class="gc-caption gc-muted">Дизайн: <a href="https://github.com/irreligious86/ground-control-ui">Ground Control UI</a>. Шрифти IBM Plex Sans і JetBrains Mono — ліцензія OFL.</p>
+</footer>
+</body>
+</html>
