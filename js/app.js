@@ -1,3 +1,12 @@
+// Always open at the top of the page (unless a section link is in the URL).
+// Stops the browser from restoring an old scroll position on reload/back.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+(function () {
+  function toTop() { if (!location.hash) window.scrollTo(0, 0); }
+  toTop();
+  window.addEventListener('load', toTop);
+  window.addEventListener('pageshow', toTop);
+})();
 // Pre-flight checklist: remembers ticks per browser, shows "ready" when all are done.
 (function () {
   var KEY = 'starlink-prep-checklist';
